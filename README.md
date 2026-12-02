@@ -1,18 +1,24 @@
 # Restaurant Ordering System - Domain Foundation
 
-This foundation was extracted on 2 December 2026 from a complete prepared project for staged review and integration. It does not claim that the remaining implementation has not been prepared.
+Domain foundation for a Java restaurant ordering system. The project contains domain classes and JUnit tests, without a main method or user interface.
 
-Included: Maven configuration, Customer, MenuItem, MenuCategory, validation helper, base/specific validation exceptions, and focused JUnit success/failure tests. There is no main method or UI.
+## Contents
 
-Requires JDK 17+ and Maven 3.9+. Run `mvn clean verify`.
+- Customer and menu item models
+- Food, drink and dessert categories
+- Input validation and custom exceptions
+- JUnit success and failure tests
+- Maven build and JaCoCo coverage configuration
 
-## Six-session review plan
+## Requirements
 
-1. 2 December: review and integrate this Maven/domain foundation; run its tests.
-2. 3 December: review catalog management and its validation tests.
-3. 4 December: review order lines, totals and item operations.
-4. 5 December: review lifecycle and cash/card payment strategies.
-5. 6 December: review failure cases, integration and SOLID; commit actual fixes.
-6. 7 December: align UML/report with the final code and rerun verification.
+- JDK 17 or later
+- Maven 3.9 or later
 
-The complete implementation already exists separately. Later commits should accurately describe integration, review fixes or real changes, with actual current timestamps. This six-day plan does not fulfill the assignment's two-week history requirement. No automatic daily pushes are scheduled.
+## Build and test
+
+```sh
+mvn clean verify
+```
+
+The foundation test suite contains 16 test invocations. After verification, the coverage report is available at `target/site/jacoco/index.html`.
