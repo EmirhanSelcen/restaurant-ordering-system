@@ -7,6 +7,8 @@ Domain foundation for a Java restaurant ordering system. The project contains do
 - Customer and menu item models
 - Food, drink and dessert categories
 - Menu catalog lookup, addition and removal with duplicate protection
+- Order creation through a factory
+- Order lines, quantity merging, item removal and exact totals
 - Input validation and custom exceptions
 - JUnit success and failure tests
 - Maven build and JaCoCo coverage configuration
@@ -22,4 +24,4 @@ Domain foundation for a Java restaurant ordering system. The project contains do
 mvn clean verify
 ```
 
-The test suite contains 28 test invocations. After verification, the coverage report is available at `target/site/jacoco/index.html`.
+The test suite contains 52 test invocations. After verification, the coverage report is available at `target/site/jacoco/index.html`.
