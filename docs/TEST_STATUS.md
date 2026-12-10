@@ -2,7 +2,7 @@
 
 Validation date: 10 December 2026 (Europe/Istanbul).
 Environment: Eclipse Adoptium OpenJDK 17.0.18, Apache Maven 3.9.9, Windows.
-Command: `mvn -B clean verify`.
+Command: `.\mvnw.cmd -B clean verify` (Maven Wrapper).
 Result: **BUILD SUCCESS**.
 
 | Test class | Tests | Failures | Errors | Skipped |
@@ -24,4 +24,4 @@ Parameterized invocations count separately. Measured coverage does not prove the
 
 Production-source inspection found no main method, Scanner, console output or system-clock reads. No external card network, database or concurrent runtime is implemented. The test and coverage reports can be regenerated with the command above.
 
-The written report is delivered separately.
+The final English report is included at the project root.
